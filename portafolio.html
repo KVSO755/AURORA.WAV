@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio — AURORA STUDIO™</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portafolio.css">
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR MARQUEE -->
+  <header class="top-marquee-bar">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span>🎨 PORTAFOLIO OFICIAL AURORA STUDIO</span>
+        <span>✦ BRANDING • WEB RETRO • PACKAGING • EDITORIAL • ILUSTRACIÓN 3D</span>
+        <span>♥ 9 CASOS DE ESTUDIO SELECCIONADOS 2026</span>
+        <span>🎨 PORTAFOLIO OFICIAL AURORA STUDIO</span>
+        <span>✦ BRANDING • WEB RETRO • PACKAGING • EDITORIAL • ILUSTRACIÓN 3D</span>
+      </div>
+    </div>
+    <div class="top-auth-links">
+      <a href="index.html">← inicio</a>
+      <span>|</span>
+      <button type="button" onclick="openQuoteModal()">cotizar</button>
+    </div>
+  </header>
+
+  <div class="main-desktop">
+
+    <!-- NAVEGACIÓN -->
+    <nav class="main-nav">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-text-wrap">
+          <span>aurora</span>
+          <span>studio</span>
+        </div>
+      </a>
+      <div class="nav-icons">
+        <a href="index.html" class="nav-item">
+          <div class="nav-icon-box" style="background: #FFE5F1;">🏠</div>
+          <span>inicio</span>
+        </a>
+        <a href="#top-portafolio" class="nav-item active">
+          <div class="nav-icon-box" style="background: #FFE8B3;">📁</div>
+          <span>portafolio</span>
+        </a>
+        <a href="index.html#servicios" class="nav-item">
+          <div class="nav-icon-box" style="background: #FFF0CC;">☆</div>
+          <span>servicios</span>
+        </a>
+        <button type="button" class="nav-item nav-btn-reset" onclick="openQuoteModal()">
+          <div class="nav-icon-box" style="background: #FFD6E8;">💌</div>
+          <span>cotizar</span>
+        </button>
+      </div>
+
+      <div class="search-wrap">
+        <input type="text" id="portfolioSearch" class="search-input" placeholder="filtrar por marca o estilo..." oninput="applyPortfolioFilters()">
+        <button type="button" class="search-btn" onclick="applyPortfolioFilters()">🔍</button>
+      </div>
+    </nav>
+
+    <!-- BOTÓN SUPERIOR PARA REGRESAR A LA PÁGINA PRINCIPAL -->
+    <div class="top-back-bar">
+      <a href="index.html" class="btn-y2k-blue">← regresar a la página principal</a>
+    </div>
+
+    <!-- VENTANA PRINCIPAL DE PORTAFOLIO -->
+    <section class="win-box portfolio-main-win" id="top-portafolio">
+      <div class="win-titlebar tb-rv-mag">
+        <div class="win-title-left">
+          <span>📁</span>
+          <span>portafolio_completo_2026.exe</span>
+        </div>
+        <div class="win-controls">
+          <div class="win-ctrl-btn">_</div>
+          <div class="win-ctrl-btn">□</div>
+          <a href="index.html" class="win-ctrl-btn win-close-link">×</a>
+        </div>
+      </div>
+
+      <div class="portfolio-inner">
+        <div class="portfolio-header-bar">
+          <div>
+            <h1 class="portfolio-heading">Proyectos Seleccionados</h1>
+            <p class="portfolio-sub">Explora nuestros casos de estudio y solicita una cotización inspirada en el estilo que más te guste.</p>
+          </div>
+
+          <div class="portfolio-count-badge">
+            mostrando: <span id="visibleCount">9</span> de 9 proyectos
+          </div>
+        </div>
+
+        <!-- FILTROS POR CATEGORÍA -->
+        <div id="filterBtnGroup" class="filter-chip-row">
+          <button type="button" class="btn-y2k-pink filter-chip" data-filter="all" onclick="setCategory('all', this)">✦ todos (9)</button>
+          <button type="button" class="btn-y2k-blue filter-chip" data-filter="branding" onclick="setCategory('branding', this)">★ branding (2)</button>
+          <button type="button" class="btn-y2k-blue filter-chip" data-filter="web" onclick="setCategory('web', this)">💻 web y2k (2)</button>
+          <button type="button" class="btn-y2k-blue filter-chip" data-filter="packaging" onclick="setCategory('packaging', this)">📦 packaging (2)</button>
+          <button type="button" class="btn-y2k-blue filter-chip" data-filter="editorial" onclick="setCategory('editorial', this)">📖 editorial (2)</button>
+          <button type="button" class="btn-y2k-blue filter-chip" data-filter="ilustracion" onclick="setCategory('ilustracion', this)">🎨 ilustración 3d (1)</button>
+        </div>
+
+        <!-- GRID DE 9 TARJETAS -->
+        <div class="products-grid" id="portfolioGrid">
+
+          <div class="product-card" data-cat="packaging" data-search="kira matcha bar packaging y2k vasos stickers holograficos">
+            <div class="product-img-box" style="background:linear-gradient(135deg, #FFF0CC, #FFE066);">
+              <svg viewBox="0 0 120 100" width="110" height="90">
+                <rect x="42" y="24" width="36" height="54" rx="5" fill="#FFB300" stroke="#1E0512" stroke-width="2.5"/>
+                <rect x="37" y="18" width="46" height="8" rx="3" fill="#FFFDF9" stroke="#1E0512" stroke-width="2"/>
+                <line x1="66" y1="6" x2="60" y2="18" stroke="#FF007F" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="60" cy="50" r="9" fill="#FF007F" stroke="#1E0512" stroke-width="2"/>
+                <text x="60" y="53" font-family="Silkscreen" font-size="6" text-anchor="middle" fill="#FFFDF9">KIRA</text>
+              </svg>
+            </div>
+            <div class="product-title">Kira Matcha Bar</div>
+            <div class="product-price">Packaging y Stickers • 2026</div>
+            <button type="button" class="add-cart-btn" onclick="openProject('Kira Matcha Bar', 'Packaging Y2K & Merch', '2026', 'Manual de empaque, vasos térmicos holográficos, bolsas kraft ilustradas y planilla de 12 stickers coleccionables.', 'Aumentó el contenido generado por usuarios en Instagram y TikTok en un 210% durante el mes de lanzamiento.')">ver caso de estudio</button>
+          </div>
+
+          <div class="product-card" data-cat="web" data-search="cyberpop festival web 3d retro cartel boletos digitales">
+            <div class="product-img-box" style="background:linear-gradient(135deg, #B8004C, #FF007F);">
+              <svg viewBox="0 0 120 100" width="110" height="90">
+                <rect x="18" y="16" width="84" height="66" rx="6" fill="#FFFDF9" stroke="#1E0512" stroke-width="2.5"/>
+                <rect x="18" y="16" width="84" height="14" rx="4" fill="#FFB300" stroke="#1E0512" stroke-width="2"/>
+                <text x="60" y="56" font-family="Fredoka" font-size="15" font-weight="700" text-anchor="middle" fill="#8E0038">CYBERPOP</text>
+                <rect x="36" y="64" width="48" height="11" rx="3" fill="#FF007F" stroke="#1E0512" stroke-width="1.5"/>
+                <text x="60" y="72" font-family="Silkscreen" font-size="6" text-anchor="middle" fill="#FFFDF9">TICKETS</text>
+              </svg>
+            </div>
+            <div class="product-title">CyberPop Festival '26</div>
+            <div class="product-price">Web Retro y UI • 2026</div>
+            <button type="button" class="add-cart-btn" onclick="openProject('CyberPop Festival 2026', 'Diseño Web Interactivo & Cartel', '2026', 'Landing page estilo escritorio Windows 98 con reproductor de lineup, cartel tipográfico cromado y pases VIP digitales.', 'Sold out de la primera fase en 48 horas con más de 18,000 visitas únicas en la web.')">ver caso de estudio</button>
+          </div>
+
+          <div class="product-card" data-cat="branding" data-search="mochi skincare identidad pop logo paleta color">
+            <div class="product-img-box" style="background:linear-gradient(135deg, #FFE5F1, #FF66B2);">
+              <svg viewBox="0 0 120 100" width="110" height="90">
+                <circle cx="60" cy="50" r="32" fill="#FFFDF9" stroke="#1E0512" stroke-width="2.5"/>
+                <circle cx="49" cy="46" r="3" fill="#1E0512"/>
+                <circle cx="71" cy="46" r="3" fill="#1E0512"/>
+                <path d="M53 56 Q60 63 67 56" stroke="#FF007F" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <ellipse cx="42" cy="53" rx="4" ry="2.5" fill="#FF66B2"/>
+                <ellipse cx="78" cy="53" rx="4" ry="2.5" fill="#FF66B2"/>
+              </svg>
+            </div>
+            <div class="product-title">Mochi Skincare Lab</div>
+            <div class="product-price">Branding y Mascota • 2026</div>
+            <button type="button" class="add-cart-btn" onclick="openProject('Mochi Skincare Lab', 'Identidad Visual Completa', '2026', 'Logotipo principal, sistema de íconos kawaii, personaje mascota, paleta magenta-ámbar y brandbook de 40 páginas.', 'Posicionamiento inmediato en 15 tiendas boutique con reconocimiento de marca instantáneo.')">ver caso de estudio</button>
+          </div>
+          <div class="product-card" data-cat="editorial" data-search="pixel zine revista editorial maquetacion portada tipografia">
+            <div class="product-img-box" style="background:linear-gradient(135deg, #FFF2CC, #FF7B00);">
+              <svg viewBox="0 0 120 100" width="110" height="90">
+                <rect x="28" y="12" width="64" height="76" rx="3" fill="#FFFDF9" stroke="#1E0512" stroke-width="2.5"/>
+                <rect x="34" y="18" width="52" height="16" fill="#8E0038"/>
+                <text x="60" y="30" font-family="Fredoka" font-size="11" font-weight="700" text-anchor="middle" fill="#FFE066">ZINE #04</text>
+                <rect x="34" y="40" width="24" height="38" fill="#FF007F" stroke="#1E0512" stroke-width="1.5"/>
+                <line x1="63" y1="44" x2="85" y2="44" stroke="#1E0512" stroke-width="2"/>
+                <line x1="63" y1="52" x2="85" y2="52" stroke="#1E0512" stroke-width="2"/>
+                <line x1="63" y1="60" x2="80" y2="60" stroke="#1E0512" stroke-width="2"/>
+                <line x1="63" y1="68" x2="85" y2="68" stroke="#1E0512" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="product-title">Pixel Zine — Edición 04</div>
+            <div class="product-price">Diseño Editorial • 2026</div>
+            <button type="button" class="add-cart-btn" onclick="openProject('Pixel Zine — Edición 04', 'Diseño Editorial & Retícula Experimental', '2026', 'Dirección editorial de 84 páginas sobre cultura digital en Latinoamérica, portada con barniz UV y póster desplegable.', 'Tiraje agotado de 1,500 ejemplares impresos en papel couché reciclado.')">ver caso de estudio</button>
+          </div>
+
+          <div class="product-card" data-cat="packaging" data-search="velvet soda latas bebidas packaging retro ilustracion">
+            <div class="product-img-box" style="background:linear-gradient(135deg, #FFD6E8, #B8004C);">
+              <svg viewBox="0 0 120 100" width="110" height="90">
+                <rect x="42" y="16" width="36" height="68" rx="10" fill="#FF007F" stroke="#1E0512" stroke-width="2.5"/>
+                <rect x="46" y="12" width="28" height="6" rx="2" fill="#FFE066" stroke="#1E0512" stroke-width="2"/>
+                <path d="M42 44 Q60 34 78 44 L78 62 Q60 52 42 62 Z" fill="#FFB300" stroke="#1E0512" stroke-width="1.5"/>
+                <text x="60" y="54" font-family="Fredoka" font-size="9" font-weight="700" text-anchor="middle" fill="#1E0512">VELVET</text>
+              </svg>
+            </div>
+            <div class="product-title">Velvet Soda Botánica</div>
+            <div class="product-price">Packaging de Bebidas • 2025</div>
+            <button type="button" class="add-cart-btn" onclick="openProject('Velvet Soda Botánica', 'Diseño de Latas & Six-Pack', '2025', 'Serie de 4 sabores con ilustraciones envolventes para latas de 355 ml, cajas colectoras y exhibidores punto de venta.', 'Premio local al mejor empaque independiente de bebidas artesanales.')">ver caso de estudio</button>
+          </div>
+
+          <div class="product-card" data-cat="web" data-search="luna synth archive web audio sintetizador interfaz ui">
+            <div class="product-img-box" style="background:linear-gradient(135deg, #8E0038, #FF7B00);">
+              <svg viewBox="0 0 120 100" width="110" height="90">
+                <rect x="16" y="22" width="88" height="56" rx="6" fill="#1E0512" stroke="#FFFDF9" stroke-width="2"/>
+                <polyline points="24,52 36,36 48,64 60,30 72,60 84,42 96,52" fill="none" stroke="#FFE066" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="30" cy="30" r="3" fill="#FF007F"/>
+                <circle cx="40" cy="30" r="3" fill="#FFB300"/>
+              </svg>
+            </div>
+            <div class="product-title">Luna Synth Archive</div>
+            <div class="product-price">Web App y UI Audio • 2026</div>
+            <button type="button" class="add-cart-btn" onclick="openProject('Luna Synth Archive', 'Interfaz Web & Visualizador Sonoro', '2026', 'Biblioteca web interactiva de sintetizadores vintage con controles táctiles retro, ondas en tiempo real y modo oscuro cálido.', 'Más de 45,000 sesiones mensuales de productores musicales independientes.')">ver caso de estudio</button>
+          </div>
+
+          <div class="product-card" data-cat="branding" data-search="cherry bomb nail studio salon branding logotipo">
+            <div class="product-img-box" style="background:linear-gradient(135deg, #FFE066, #FF007F);">
+              <svg viewBox="0 0 120 100" width="110" height="90">
+                <path d="M60 22 Q46 38 44 54" stroke="#8E0038" stroke-width="3" fill="none"/>
+                <path d="M60 22 Q74 38 76 54" stroke="#8E0038" stroke-width="3" fill="none"/>
+                <circle cx="42" cy="62" r="14" fill="#B8004C" stroke="#1E0512" stroke-width="2.5"/>
+                <circle cx="78" cy="62" r="14" fill="#FF007F" stroke="#1E0512" stroke-width="2.5"/>
+                <circle cx="38" cy="58" r="3.5" fill="#FFFDF9"/>
+                <circle cx="74" cy="58" r="3.5" fill="#FFFDF9"/>
+              </svg>
+            </div>
+            <div class="product-title">Cherry Bomb Nail Bar</div>
+            <div class="product-price">Identidad y Señalética • 2025</div>
+            <button type="button" class="add-cart-btn" onclick="openProject('Cherry Bomb Nail Bar', 'Rebranding & Experiencia en Local', '2025', 'Isotipo de cerezas cromadas, menú de servicios plastificado tipo año 2000, tarjetas de fidelidad y neón interior.', 'Incremento del 65% en reservaciones recurrentes tras la renovación de imagen.')">ver caso de estudio</button>
+          </div>
+
+          <div class="product-card" data-cat="editorial" data-search="catalogo exposicion arte museografia cartel editorial">
+            <div class="product-img-box" style="background:linear-gradient(135deg, #FFF8EB, #FFD6E8);">
+              <svg viewBox="0 0 120 100" width="110" height="90">
+                <rect x="22" y="18" width="38" height="62" fill="#FFFDF9" stroke="#1E0512" stroke-width="2"/>
+                <rect x="60" y="18" width="38" height="62" fill="#FFF0CC" stroke="#1E0512" stroke-width="2"/>
+                <circle cx="41" cy="44" r="11" fill="#B8004C" stroke="#1E0512" stroke-width="1.5"/>
+                <rect x="66" y="28" width="26" height="18" fill="#FF7B00" stroke="#1E0512" stroke-width="1.5"/>
+                <line x1="66" y1="54" x2="92" y2="54" stroke="#1E0512" stroke-width="2"/>
+                <line x1="66" y1="62" x2="86" y2="62" stroke="#1E0512" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="product-title">Catálogo Arte y Iconología</div>
+            <div class="product-price">Editorial y Museografía • 2026</div>
+            <button type="button" class="add-cart-btn" onclick="openProject('Catálogo Arte & Iconología', 'Publicación Cultural & Infografía', '2026', 'Sistema editorial bilingüe, cédulas de sala, línea del tiempo visual e infografía didáctica para exposición temporal.', 'Seleccionado como pieza destacada en muestra universitaria de diseño editorial.')">ver caso de estudio</button>
+          </div>
+
+          <div class="product-card" data-cat="ilustracion" data-search="dreambot 3d ilustracion personajes iconos blender">
+            <div class="product-img-box" style="background:linear-gradient(135deg, #FFB300, #B8004C);">
+              <svg viewBox="0 0 120 100" width="110" height="90">
+                <polygon points="60,12 72,38 100,42 79,61 84,88 60,75 36,88 41,61 20,42 48,38" fill="#FFE066" stroke="#1E0512" stroke-width="2.5"/>
+                <circle cx="52" cy="50" r="3" fill="#1E0512"/>
+                <circle cx="68" cy="50" r="3" fill="#1E0512"/>
+                <path d="M54 58 Q60 64 66 58" stroke="#1E0512" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="product-title">DreamBot 3D Icon Pack</div>
+            <div class="product-price">Ilustración 3D y Renders • 2026</div>
+            <button type="button" class="add-cart-btn" onclick="openProject('DreamBot 3D Icon Pack', 'Set de 30 Objetos 3D Estilizados', '2026', 'Colección de renders en alta resolución con materiales plásticos glossy y cromados listos para web, redes y motion.', 'Más de 3,200 descargas por estudios y creadores digitales.')">ver caso de estudio</button>
+          </div>
+
+        </div>
+
+        <!-- MENSAJE SI NO HAY RESULTADOS -->
+        <div id="emptyPortfolioMsg" class="empty-portfolio-box">
+          <p class="empty-portfolio-title">No encontramos proyectos con ese filtro 💔</p>
+          <button type="button" class="btn-y2k-pink" onclick="resetFilters()">ver todos los proyectos</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNER DE CONTINUACIÓN PARA SOLICITAR COTIZACIÓN -->
+    <section class="welcome-banner-card portfolio-banner-wrap">
+      <div class="banner-inner-art">
+        <h2 class="banner-3d-heading">¿LISTO PARA CREAR TU PRÓXIMO CASO DE ÉXITO?</h2>
+        <p class="banner-tagline">Cuéntanos qué necesitas y recibe una propuesta visual y presupuesto en menos de 24 horas.</p>
+        <button type="button" class="banner-shop-btn" onclick="openQuoteModal('Proyecto inspirador del portafolio')">solicitar cotización →</button>
+      </div>
+    </section>
+
+    <!-- BOTÓN INFERIOR PARA REGRESAR A LA PÁGINA PRINCIPAL -->
+    <footer class="portfolio-footer">
+      <a href="index.html" class="btn-y2k-pink">← regresar a aurora studio</a>
+    </footer>
+  </div>
+
+  <!-- MODAL DETALLE DE PROYECTO -->
+  <div class="retro-modal-overlay" id="projectModal">
+    <div class="retro-modal-win">
+      <div class="win-titlebar tb-mag-ora">
+        <div class="win-title-left"><span id="projTitleBar">caso_estudio.txt</span></div>
+        <div class="win-controls">
+          <div class="win-ctrl-btn" onclick="closeProject()">×</div>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-meta-row">
+          <span id="projCategoryBadge" class="proj-cat-badge"></span>
+          <span id="projYearBadge" class="proj-year-badge"></span>
+        </div>
+        <h3 id="projHeading" class="modal-heading"></h3>
+        <p class="modal-label">✦ Entregables y solución:</p>
+        <p id="projDesc" class="modal-copy"></p>
+        <p class="modal-label">✦ Impacto:</p>
+        <p id="projImpact" class="modal-impact-box"></p>
+        <div class="modal-actions-between">
+          <button type="button" class="btn-y2k-pink" onclick="openQuoteFromProject()">quiero algo así ✨</button>
+          <button type="button" class="win-ok-btn" onclick="closeProject()">cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL SOLICITAR COTIZACIÓN -->
+  <div class="retro-modal-overlay" id="quoteRequestModal">
+    <div class="retro-modal-win">
+      <div class="win-titlebar tb-rv-mag">
+        <div class="win-title-left"><span>💌 solicitar_cotizacion.exe</span></div>
+        <div class="win-controls">
+          <div class="win-ctrl-btn" onclick="closeQuoteModal()">×</div>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <h3 class="modal-heading">Solicita tu cotización ✨</h3>
+        <p class="modal-subcopy">Completa estos datos y te enviamos tu cotización personalizada.</p>
+
+        <form id="portfolioQuoteForm" class="quote-form" onsubmit="submitPortfolioQuote(event)">
+          <input type="text" id="qClientName" class="form-field" placeholder="Tu nombre o marca" required>
+          <input type="email" id="qClientEmail" class="form-field" placeholder="Tu correo electrónico" required>
+
+          <select id="qServiceType" class="form-field" required>
+            <option value="">Selecciona el servicio principal...</option>
+            <option value="Branding & Identidad Pop ($450)">Branding &amp; Identidad Pop ($450)</option>
+            <option value="Diseño Web Retro / Y2K ($680)">Diseño Web Retro / Y2K ($680)</option>
+            <option value="Packaging & Merch ($320)">Packaging &amp; Merch ($320)</option>
+            <option value="Diseño Editorial / Catálogo">Diseño Editorial / Catálogo</option>
+            <option value="Ilustración 3D / Dirección de Arte">Ilustración 3D / Dirección de Arte</option>
+          </select>
+
+          <select id="qBudgetRange" class="form-field">
+            <option value="Presupuesto estimado: $300 - $500 USD">Presupuesto estimado: $300 - $500 USD</option>
+            <option value="Presupuesto estimado: $500 - $900 USD">Presupuesto estimado: $500 - $900 USD</option>
+            <option value="Presupuesto estimado: +$900 USD">Presupuesto estimado: +$900 USD</option>
+          </select>
+
+          <textarea id="qProjectDetails" rows="3" class="form-field" placeholder="Referencia del portafolio, fecha de entrega deseada o detalles de tu idea..." required></textarea>
+
+          <div class="modal-actions-end">
+            <button type="button" class="win-ok-btn" onclick="closeQuoteModal()">cancelar</button>
+            <button type="submit" class="btn-y2k-pink">enviar cotización ✨</button>
+          </div>
+        </form>
+
+        <div id="quoteConfirmationBox" class="quote-confirm-box">
+          <h4 class="quote-confirm-title">¡Solicitud recibida en Aurora Studio! 🎉</h4>
+          <p id="quoteSummaryText" class="quote-confirm-copy"></p>
+          <div class="modal-actions-end">
+            <button type="button" class="btn-y2k-blue" onclick="resetQuoteModal()">cotizar otro</button>
+            <button type="button" class="btn-y2k-pink" onclick="closeQuoteModal()">listo</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="y2k-toast" id="y2kToast">✨ listo!</div>
+
+  <!-- BARRA DE TAREAS WINDOWS 98 -->
+  <div class="win98-taskbar">
+    <a href="index.html" class="task-tab">🏠 inicio</a>
+    <div class="taskbar-mid-group">
+      <a href="#top-portafolio" class="task-tab active">📁 portafolio_2026.exe</a>
+      <button type="button" class="task-tab" onclick="openQuoteModal()">💌 cotizar</button>
+    </div>
+    <span class="taskbar-brand-label">AURORA STUDIO™</span>
+  </div>
+
+  <script>
+    let activeCategory = 'all';
+    let currentViewedProject = '';
+    let toastTimer;
+
+    function showToast(msg) {
+      const t = document.getElementById('y2kToast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove('show'), 2500);
+    }
+
+    function setCategory(cat, btnElement) {
+      activeCategory = cat;
+
+      document.querySelectorAll('.filter-chip').forEach(btn => {
+        btn.classList.remove('btn-y2k-pink');
+        btn.classList.add('btn-y2k-blue');
+      });
+      if (btnElement) {
+        btnElement.classList.remove('btn-y2k-blue');
+        btnElement.classList.add('btn-y2k-pink');
+      }
+
+      applyPortfolioFilters();
+    }
+
+    function applyPortfolioFilters() {
+      const query = document.getElementById('portfolioSearch').value.trim().toLowerCase();
+      const cards = document.querySelectorAll('#portfolioGrid .product-card');
+      let count = 0;
+
+      cards.forEach(card => {
+        const matchesCat = activeCategory === 'all' || card.dataset.cat === activeCategory;
+        const matchesText = !query || card.dataset.search.includes(query) || card.textContent.toLowerCase().includes(query);
+
+        if (matchesCat && matchesText) {
+          card.style.display = 'flex';
+          count++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      document.getElementById('visibleCount').textContent = count;
+      document.getElementById('emptyPortfolioMsg').style.display = count === 0 ? 'block' : 'none';
+    }
+
+    function resetFilters() {
+      document.getElementById('portfolioSearch').value = '';
+      const allBtn = document.querySelector('.filter-chip[data-filter="all"]');
+      setCategory('all', allBtn);
+    }
+
+    function openProject(title, category, year, desc, impact) {
+      currentViewedProject = `${title} (${category})`;
+      document.getElementById('projTitleBar').textContent = title.toLowerCase().replace(/\s+/g, '_') + '.txt';
+      document.getElementById('projCategoryBadge').textContent = category;
+      document.getElementById('projYearBadge').textContent = 'AÑO ' + year;
+      document.getElementById('projHeading').textContent = title;
+      document.getElementById('projDesc').textContent = desc;
+      document.getElementById('projImpact').textContent = impact;
+      document.getElementById('projectModal').classList.add('open');
+    }
+
+    function closeProject() {
+      document.getElementById('projectModal').classList.remove('open');
+    }
+
+    function openQuoteFromProject() {
+      const ref = currentViewedProject || 'Proyecto del portafolio';
+      closeProject();
+      openQuoteModal(`Inspirado en el caso de estudio: ${ref}. `);
+    }
+
+    function openQuoteModal(prefillText = '') {
+      resetQuoteModal();
+      if (prefillText) {
+        document.getElementById('qProjectDetails').value = prefillText;
+      }
+      document.getElementById('quoteRequestModal').classList.add('open');
+    }
+
+    function closeQuoteModal() {
+      document.getElementById('quoteRequestModal').classList.remove('open');
+    }
+
+    function resetQuoteModal() {
+      document.getElementById('portfolioQuoteForm').reset();
+      document.getElementById('portfolioQuoteForm').style.display = 'flex';
+      document.getElementById('quoteConfirmationBox').style.display = 'none';
+    }
+
+    function submitPortfolioQuote(e) {
+      e.preventDefault();
+      const name = document.getElementById('qClientName').value.trim();
+      const email = document.getElementById('qClientEmail').value.trim();
+      const service = document.getElementById('qServiceType').value;
+      const budget = document.getElementById('qBudgetRange').value;
+
+      document.getElementById('portfolioQuoteForm').style.display = 'none';
+      document.getElementById('quoteSummaryText').textContent =
+        `Gracias, ${name}. Registramos tu solicitud de "${service}" (${budget}) y enviaremos tu propuesta a ${email}.`;
+      document.getElementById('quoteConfirmationBox').style.display = 'block';
+      showToast('💌 Cotización enviada a Aurora Studio');
+    }
+  </script>
+</body>
+</html>

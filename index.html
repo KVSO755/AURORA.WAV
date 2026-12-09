@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURORA STUDIO™ — Estudio de Diseño Gráfico Y2K y Retro Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@500;700&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- BARRA SUPERIOR MARQUEE -->
+  <header class="top-marquee-bar">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span>✨ NUEVA AGENDA ABIERTA 2027!</span>
+        <span>☾ MIRA NUESTRO PORTAFOLIO</span>
+        <span>✧ ✦</span>
+        <span>✦ REVISIONES ILIMITADAS EN BRANDING</span>
+        <span>IDENTIDAD VISUAL • WEB RETRO • PACKAGING</span>
+        <span>✨ NUEVA AGENDA ABIERTA 2027!</span>
+        <span>☾ MIRA NUESTRO PORTAFOLIO</span>
+        <span>✧ ✦</span>
+        <span>✦ REVISIONES ILIMITADAS EN BRANDING</span>
+        <span>IDENTIDAD VISUAL • WEB RETRO • PACKAGING</span>
+      </div>
+    </div>
+    <div class="top-auth-links">
+      <button type="button" onclick="openBriefModal()">briefing</button>
+      <span>|</span>
+      <button type="button" onclick="toggleQuoteDrawer()">cotizar</button>
+      <span class="smiley-badge" title="vibes creativas">☺</span>
+    </div>
+  </header>
+
+  <!-- CONTENEDOR PRINCIPAL -->
+  <div class="main-desktop">
+
+    <!-- NAVEGACIÓN -->
+    <nav class="main-nav">
+      <div class="brand-logo" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+        <div class="logo-text-wrap">
+          <span class="logo-top">aurora</span>
+          <span class="logo-bottom">studio</span>
+        </div>
+        <svg class="logo-bunny" viewBox="0 0 60 60" fill="none">
+          <path d="M22 25 C18 8, 26 5, 28 22" fill="#FFFDF9" stroke="#1E0512" stroke-width="2.5"/>
+          <path d="M35 23 C38 6, 46 8, 40 25" fill="#FFFDF9" stroke="#1E0512" stroke-width="2.5"/>
+          <path d="M23 22 C21 11, 25 10, 26 21" fill="#FF007F"/>
+          <path d="M36 22 C38 11, 42 12, 39 22" fill="#FF007F"/>
+          <circle cx="31" cy="34" r="14" fill="#FFFDF9" stroke="#1E0512" stroke-width="2.5"/>
+          <circle cx="26" cy="32" r="2" fill="#1E0512"/>
+          <circle cx="36" cy="32" r="2" fill="#1E0512"/>
+          <ellipse cx="22" cy="36" rx="2.5" ry="1.5" fill="#FF66B2"/>
+          <ellipse cx="40" cy="36" rx="2.5" ry="1.5" fill="#FF66B2"/>
+          <path d="M29 36 L31 38 L33 36" stroke="#1E0512" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="nav-icons">
+        <a href="#inicio" class="nav-item active">
+          <div class="nav-icon-box" style="background: #FFE5F1;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E0512" stroke-width="2">
+              <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" fill="#FF007F"/>
+            </svg>
+          </div>
+          <span>inicio</span>
+        </a>
+        <a href="#servicios" class="nav-item">
+          <div class="nav-icon-box" style="background: #FFF0CC;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E0512" stroke-width="2">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#FFB300"/>
+            </svg>
+          </div>
+          <span>servicios</span>
+        </a>
+        <a href="#estudio" class="nav-item">
+          <div class="nav-icon-box" style="background: #FFD6E7;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E0512" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" fill="#B8004C"/>
+            </svg>
+          </div>
+          <span>estudio</span>
+        </a>
+        <a href="portafolio.html" class="nav-item">
+          <div class="nav-icon-box" style="background: #FFE8B3;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E0512" stroke-width="2">
+              <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" fill="#FF7B00"/>
+            </svg>
+          </div>
+          <span>portafolio</span>
+        </a>
+        <a href="#proceso" class="nav-item">
+          <div class="nav-icon-box" style="background: #FFF2CC;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E0512" stroke-width="2">
+              <circle cx="12" cy="12" r="10" fill="#FFE066"/>
+              <path d="M8 14s1.5 2 4 2 4-2 4-2" stroke-linecap="round"/>
+              <line x1="9" y1="9" x2="9.01" y2="9" stroke-width="3" stroke-linecap="round"/>
+              <line x1="15" y1="9" x2="15.01" y2="9" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span>proceso</span>
+        </a>
+        <a href="#contacto" class="nav-item" onclick="openBriefModal(); return false;">
+          <div class="nav-icon-box" style="background: #FFD6E8;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E0512" stroke-width="2">
+              <rect x="2" y="4" width="20" height="16" rx="2" fill="#E60073"/>
+              <polyline points="22,6 12,13 2,6" stroke="#FFFDF9"/>
+            </svg>
+          </div>
+          <span>contacto</span>
+        </a>
+      </div>
+
+      <div class="search-wrap">
+        <input type="text" id="siteSearchInput" class="search-input" placeholder="buscar proyectos, servicios..." onkeyup="handleSearch(event)">
+        <button type="button" class="search-btn" onclick="executeSearch()">🔍</button>
+        <svg class="cursor-hand" viewBox="0 0 24 24" fill="#FFFDF9" stroke="#1E0512" stroke-width="1.8">
+          <path d="M9 11V4a1.5 1.5 0 0 1 3 0v5h1.5a1.5 1.5 0 0 1 1.5 1.5v.5h1.5a1.5 1.5 0 0 1 1.5 1.5v1h1a1.5 1.5 0 0 1 1.5 1.5v3.5a4.5 4.5 0 0 1-4.5 4.5H11a4.5 4.5 0 0 1-3.8-2.1L4.5 16.5a1.4 1.4 0 0 1 2-1.9L9 16.5V11z"/>
+        </svg>
+      </div>
+    </nav>
+
+    <!-- SECCIÓN 1: GRID HERO -->
+    <section class="hero-grid" id="inicio">
+
+      <!-- COLUMNA IZQUIERDA -->
+      <aside class="left-col" aria-label="Especialidades y accesos rápidos">
+        <div class="win-box">
+          <div class="win-titlebar tb-rv-mag">
+            <div class="win-title-left">
+              <span>☾</span>
+              <span>especialidades</span>
+            </div>
+            <div class="win-controls">
+              <div class="win-ctrl-btn">_</div>
+              <div class="win-ctrl-btn">□</div>
+              <div class="win-ctrl-btn">×</div>
+            </div>
+          </div>
+          <ul class="quick-links-list">
+            <li onclick="filterServices('branding')">
+              <span class="ql-left"><span class="ql-icon" style="background:#FFF0CC">☆</span> branding y2k</span>
+              <span class="ql-arrow">&gt;</span>
+            </li>
+            <li onclick="filterServices('web')">
+              <span class="ql-left"><span class="ql-icon" style="background:#FFE5F1">🔥</span> diseño web retro</span>
+              <span class="ql-arrow">&gt;</span>
+            </li>
+            <li onclick="filterServices('packaging')">
+              <span class="ql-left"><span class="ql-icon" style="background:#FFD6E8">📦</span> packaging</span>
+              <span class="ql-arrow">&gt;</span>
+            </li>
+            <li onclick="openBriefModal()">
+              <span class="ql-left"><span class="ql-icon" style="background:#FFE0EC">💌</span> cotización custom</span>
+              <span class="ql-arrow">&gt;</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Caja de bienvenida + Tamagotchi -->
+        <div class="welcome-note-wrap">
+          <div class="welcome-note-box">
+            <p>
+              <strong>hola creador!</strong> ✨<br>
+              gracias x visitar aurora!<br>
+              hacemos marcas icónicas<br>
+              con alma retro y pop<br>
+              <span style="color:#E60073;">♥ xoxo aurora studio</span>
+            </p>
+          </div>
+
+          <div class="tamagotchi-widget" title="Cuida a Pixel, nuestra mascota del estudio">
+            <svg viewBox="0 0 110 130" width="96" height="114">
+              <circle cx="55" cy="8" r="5" fill="none" stroke="#1E0512" stroke-width="2"/>
+              <path d="M55 12 C24 12, 12 45, 12 80 C12 112, 30 124, 55 124 C80 124, 98 112, 98 80 C98 45, 86 12, 55 12 Z" fill="#FF007F" stroke="#1E0512" stroke-width="3"/>
+              <path d="M22 45 Q18 70 22 92" stroke="#FF85C1" stroke-width="4" stroke-linecap="round" fill="none"/>
+              <rect x="28" y="36" width="54" height="46" rx="8" fill="#8E0038" stroke="#1E0512" stroke-width="2.5"/>
+              <rect x="33" y="41" width="44" height="36" rx="4" fill="#FFF3D6" stroke="#1E0512" stroke-width="2"/>
+              <text x="55" y="50" font-family="Silkscreen" font-size="6" text-anchor="middle" fill="#8E0038">PIXEL AI</text>
+              <g id="tamaPet">
+                <circle cx="55" cy="63" r="8" fill="#FFB300" stroke="#1E0512" stroke-width="1.5"/>
+                <circle cx="52" cy="61" r="1.3" fill="#1E0512"/>
+                <circle cx="58" cy="61" r="1.3" fill="#1E0512"/>
+                <path d="M52 65 Q55 68 58 65" stroke="#1E0512" stroke-width="1.5" fill="none"/>
+              </g>
+              <circle cx="38" cy="98" r="5" fill="#FFB300" stroke="#1E0512" stroke-width="2" class="tama-btn" onclick="interactTama('coffee')"/>
+              <circle cx="55" cy="103" r="5" fill="#FFE066" stroke="#1E0512" stroke-width="2" class="tama-btn" onclick="interactTama('inspo')"/>
+              <circle cx="72" cy="98" r="5" fill="#FF7B00" stroke="#1E0512" stroke-width="2" class="tama-btn" onclick="interactTama('nap')"/>
+            </svg>
+            <div class="tama-status" id="tamaStatus">cafeína: 100% ☕</div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- COLUMNA CENTRAL -->
+      <div class="center-hero-col">
+        <svg class="sticker-butterfly" viewBox="0 0 80 70">
+          <path d="M40 35 C20 5, 2 15, 10 35 C2 50, 22 62, 40 35 Z" fill="#FF007F" stroke="#1E0512" stroke-width="2.5"/>
+          <path d="M40 35 C60 5, 78 15, 70 35 C78 50, 58 62, 40 35 Z" fill="#FF007F" stroke="#1E0512" stroke-width="2.5"/>
+          <circle cx="22" cy="25" r="5" fill="#FFE066"/>
+          <circle cx="58" cy="25" r="5" fill="#FFE066"/>
+          <circle cx="23" cy="43" r="4" fill="#FF7B00"/>
+          <circle cx="57" cy="43" r="4" fill="#FF7B00"/>
+          <ellipse cx="40" cy="36" rx="3" ry="16" fill="#1E0512"/>
+          <path d="M38 20 Q32 10 28 12" stroke="#1E0512" stroke-width="2" fill="none"/>
+          <path d="M42 20 Q48 10 52 12" stroke="#1E0512" stroke-width="2" fill="none"/>
+        </svg>
+
+        <svg class="sticker-cd" viewBox="0 0 100 100">
+          <defs>
+            <linearGradient id="cdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#FFE066"/>
+              <stop offset="30%" stop-color="#FF7B00"/>
+              <stop offset="65%" stop-color="#FF007F"/>
+              <stop offset="100%" stop-color="#8E0038"/>
+            </linearGradient>
+          </defs>
+          <circle cx="50" cy="50" r="46" fill="url(#cdGrad)" stroke="#1E0512" stroke-width="2.5"/>
+          <path d="M50 50 L20 12 L42 6 Z" fill="rgba(255,255,255,0.55)"/>
+          <path d="M50 50 L82 86 L60 94 Z" fill="rgba(255,255,255,0.55)"/>
+          <circle cx="50" cy="50" r="16" fill="#FFE5F1" stroke="#1E0512" stroke-width="2"/>
+          <circle cx="50" cy="50" r="7" fill="#FFFDF9" stroke="#1E0512" stroke-width="2"/>
+        </svg>
+
+        <span class="sparkle-star" style="top: 8px; left: 48%; font-size: 20px;">☆</span>
+        <span class="sparkle-star" style="top: 42%; right: 44%; font-size: 22px; color:#FF007F;">✧</span>
+
+        <div class="hero-copy-area">
+          <h1 class="wordart-title">
+            <span>diseño 4</span>
+            <span>la internet</span>
+          </h1>
+          <p class="hero-subtitle">
+            Branding Y2K, diseño web nostálgico<br>
+            y dirección de arte con actitud.
+          </p>
+          <div class="hero-cta-row">
+            <a href="portafolio.html" class="btn-y2k-pink">ver portafolio →</a>
+            <button type="button" class="btn-y2k-blue" onclick="openBriefModal()">cotizar proyecto</button>
+          </div>
+          <div class="hero-sub-links">
+            <a href="#servicios">branding</a>
+            <a href="#servicios">web design</a>
+            <a href="#servicios">packaging</a>
+          </div>
+        </div>
+
+        <!-- Ventana estudio.jpg -->
+        <div class="cute-jpg-wrap">
+          <div class="win-box">
+            <div class="win-titlebar tb-mag-ora">
+              <div class="win-title-left">
+                <span>estudio.jpg</span>
+                <span style="opacity:0.7;">#</span>
+              </div>
+              <div class="win-controls">
+                <div class="win-ctrl-btn">_</div>
+                <div class="win-ctrl-btn">□</div>
+                <div class="win-ctrl-btn">×</div>
+              </div>
+            </div>
+            <div class="cute-photo-frame">
+              <svg viewBox="0 0 260 320" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="skyStudio" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#FFE066"/>
+                    <stop offset="50%" stop-color="#FF66B2"/>
+                    <stop offset="100%" stop-color="#B8004C"/>
+                  </linearGradient>
+                  <linearGradient id="screenGlow" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FF007F"/>
+                    <stop offset="100%" stop-color="#FFB300"/>
+                  </linearGradient>
+                </defs>
+                <rect width="260" height="320" fill="url(#skyStudio)"/>
+                <circle cx="45" cy="50" r="32" fill="rgba(255,255,255,0.4)"/>
+                <circle cx="220" cy="70" r="24" fill="rgba(255,224,102,0.5)"/>
+                <rect x="28" y="45" width="175" height="130" rx="8" fill="#FFF8F0" stroke="#1E0512" stroke-width="3"/>
+                <rect x="28" y="45" width="175" height="22" rx="6" fill="#8E0038" stroke="#1E0512" stroke-width="2.5"/>
+                <circle cx="42" cy="56" r="4" fill="#FFB300"/>
+                <circle cx="54" cy="56" r="4" fill="#FF007F"/>
+                <circle cx="66" cy="56" r="4" fill="#FFE066"/>
+                <rect x="40" y="76" width="105" height="86" rx="4" fill="url(#screenGlow)" stroke="#1E0512" stroke-width="2"/>
+                <text x="92" y="108" font-family="Fredoka" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFDF9" stroke="#1E0512" stroke-width="1">AURORA</text>
+                <text x="92" y="128" font-family="Silkscreen" font-size="9" text-anchor="middle" fill="#FFE066">CREATIVE LAB</text>
+                <rect x="65" y="138" width="54" height="14" rx="4" fill="#FFB300" stroke="#1E0512" stroke-width="1.5"/>
+                <text x="92" y="148" font-family="Silkscreen" font-size="7" text-anchor="middle" fill="#1E0512">RENDERING</text>
+                <rect x="152" y="76" width="40" height="86" rx="4" fill="#FFE5F1" stroke="#1E0512" stroke-width="2"/>
+                <circle cx="164" cy="92" r="5" fill="#FF007F" stroke="#1E0512" stroke-width="1"/>
+                <circle cx="180" cy="92" r="5" fill="#FFB300" stroke="#1E0512" stroke-width="1"/>
+                <circle cx="164" cy="108" r="5" fill="#B8004C" stroke="#1E0512" stroke-width="1"/>
+                <circle cx="180" cy="108" r="5" fill="#FF7B00" stroke="#1E0512" stroke-width="1"/>
+                <path d="M158 130 L186 130 M158 140 L180 140 M158 150 L184 150" stroke="#8E0038" stroke-width="2"/>
+                <rect x="15" y="190" width="230" height="130" fill="#B8004C" stroke="#1E0512" stroke-width="3"/>
+                <path d="M55 215 L145 215 L155 265 L45 265 Z" fill="#FFFDF9" stroke="#1E0512" stroke-width="2.5"/>
+                <path d="M62 222 L138 222 L145 258 L55 258 Z" fill="#FF007F" stroke="#1E0512" stroke-width="2"/>
+                <path d="M35 265 L165 265 L175 288 L25 288 Z" fill="#FFE066" stroke="#1E0512" stroke-width="2.5"/>
+                <rect x="165" y="230" width="26" height="32" rx="4" fill="#FFB300" stroke="#1E0512" stroke-width="2"/>
+                <path d="M191 236 C200 236, 200 254, 191 254" fill="none" stroke="#1E0512" stroke-width="2.5"/>
+                <path d="M173 222 Q170 214 175 208" stroke="#FFFDF9" stroke-width="2" fill="none"/>
+                <path d="M182 222 Q179 214 184 208" stroke="#FFFDF9" stroke-width="2" fill="none"/>
+              </svg>
+            </div>
+          </div>
+
+          <svg class="sticker-purple-star" viewBox="0 0 60 60">
+            <polygon points="30,3 38,21 57,23 42,36 47,55 30,45 13,55 18,36 3,23 22,21" fill="#B8004C" stroke="#1E0512" stroke-width="2.5"/>
+            <polygon points="30,11 35,23 48,24 38,33 41,45 30,39 19,45 22,33 12,24 25,23" fill="#FF7B00"/>
+          </svg>
+
+          <!-- Flip Phone -->
+          <div class="flip-phone-sticker" onclick="cyclePhoneMsg()" title="Haz clic para cambiar mensaje del estudio">
+            <svg viewBox="0 0 110 215" width="102" height="198">
+              <rect x="76" y="4" width="10" height="28" rx="4" fill="#8E0038" stroke="#1E0512" stroke-width="2.5"/>
+              <g transform="rotate(11 55 110)">
+                <rect x="20" y="18" width="70" height="86" rx="14" fill="#FF007F" stroke="#1E0512" stroke-width="3"/>
+                <rect x="28" y="28" width="54" height="58" rx="8" fill="#1E0512"/>
+                <rect x="32" y="32" width="46" height="46" rx="5" fill="#B8004C"/>
+                <text id="phoneScreenText" x="55" y="53" font-family="Silkscreen" font-size="8" text-anchor="middle" fill="#FFE066">ur brand</text>
+                <text x="55" y="67" font-family="Silkscreen" font-size="10" text-anchor="middle" fill="#FFFDF9">♥</text>
+                <rect x="28" y="100" width="54" height="10" rx="5" fill="#FFB300" stroke="#1E0512" stroke-width="2.5"/>
+                <rect x="18" y="108" width="74" height="92" rx="16" fill="#FF66B2" stroke="#1E0512" stroke-width="3"/>
+                <circle cx="55" cy="126" r="10" fill="#FFE066" stroke="#1E0512" stroke-width="2"/>
+                <circle cx="55" cy="126" r="4" fill="#B8004C"/>
+                <rect x="28" y="144" width="15" height="9" rx="3" fill="#FFFDF9" stroke="#1E0512" stroke-width="1.5"/>
+                <rect x="47" y="144" width="15" height="9" rx="3" fill="#FFFDF9" stroke="#1E0512" stroke-width="1.5"/>
+                <rect x="66" y="144" width="15" height="9" rx="3" fill="#FFFDF9" stroke="#1E0512" stroke-width="1.5"/>
+                <rect x="28" y="157" width="15" height="9" rx="3" fill="#FFFDF9" stroke="#1E0512" stroke-width="1.5"/>
+                <rect x="47" y="157" width="15" height="9" rx="3" fill="#FFFDF9" stroke="#1E0512" stroke-width="1.5"/>
+                <rect x="66" y="157" width="15" height="9" rx="3" fill="#FFFDF9" stroke="#1E0512" stroke-width="1.5"/>
+                <rect x="28" y="170" width="15" height="9" rx="3" fill="#FFFDF9" stroke="#1E0512" stroke-width="1.5"/>
+                <rect x="47" y="170" width="15" height="9" rx="3" fill="#FFFDF9" stroke="#1E0512" stroke-width="1.5"/>
+                <rect x="66" y="170" width="15" height="9" rx="3" fill="#FFFDF9" stroke="#1E0512" stroke-width="1.5"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- COLUMNA DERECHA -->
+      <div class="right-col">
+        <div class="win-box" id="newMessageWin">
+          <div class="win-titlebar tb-mag-rv">
+            <div class="win-title-left">
+              <span>nuevo mensaje!</span>
+            </div>
+            <div class="win-controls">
+              <div class="win-ctrl-btn" onclick="dismissMsg()">×</div>
+            </div>
+          </div>
+          <div class="new-msg-body">
+            <div class="new-msg-row">
+              <div class="pixel-heart-icon">♥</div>
+              <div class="new-msg-text" id="newMsgContent">
+                tienes<br>(1) nuevo mensaje
+              </div>
+            </div>
+            <button type="button" class="win-ok-btn" onclick="revealSecretOffer()">ok</button>
+          </div>
+        </div>
+
+        <div class="win-box">
+          <div class="win-titlebar tb-ora-mag">
+            <div class="win-title-left">
+              <span>estudio fm</span>
+            </div>
+            <div class="win-controls">
+              <div class="win-ctrl-btn">_</div>
+              <div class="win-ctrl-btn">□</div>
+              <div class="win-ctrl-btn">×</div>
+            </div>
+          </div>
+          <div class="now-playing-body">
+            <div class="np-top">
+              <div>
+                <div class="np-track-title" id="npTitle">render_final.mp3</div>
+                <div class="np-artist" id="npArtist">por aurora beats</div>
+              </div>
+              <div class="eq-bars paused" id="eqVisualizer">
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+                <div class="eq-bar"></div>
+              </div>
+            </div>
+            <div class="np-controls">
+              <button type="button" class="np-btn" onclick="prevTrack()" title="Anterior">|◀</button>
+              <button type="button" class="np-btn" id="playPauseBtn" onclick="togglePlay()" title="Reproducir / Pausar">▶</button>
+              <button type="button" class="np-btn" onclick="nextTrack()" title="Siguiente">▶|</button>
+            </div>
+            <div class="np-progress-row">
+              <span>(( ▷ ))</span>
+              <div class="np-progress-bar" onclick="seekAudio(event)">
+                <div class="np-progress-fill" id="npProgressFill"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reminder-note">
+          <ul>
+            <li>☆ guarda en cmky y rgb</li>
+            <li>☆ convierte textos a curvas</li>
+            <li>☆ cobra lo que vale tu arte</li>
+            <li>☆ respaldo en la nube 24/7</li>
+          </ul>
+          <span class="sparkle-star" style="top:14px; right:14px; font-size:18px;">✧</span>
+          <span class="sparkle-star" style="bottom:16px; right:26px; font-size:14px; color:#FF007F;">✦</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- SECCIÓN 2: GARANTÍAS DEL ESTUDIO -->
+    <section class="trust-newsletter-row">
+      <div class="trust-banner">
+        <div class="trust-item">
+          <div class="trust-icon-circle" style="background:#FFE066;">⚡</div>
+          <div>
+            <h4>ENTREGA ÁGIL</h4>
+            <p>bocetos en 72 hrs!</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon-circle" style="background:#FF66B2;">♥</div>
+          <div>
+            <h4>100% A MEDIDA</h4>
+            <p>cero plantillas genéricas</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon-circle" style="background:#FFB300;">📁</div>
+          <div>
+            <h4>ARCHIVOS FUENTE</h4>
+            <p>AI, Figma, PSD &amp; SVG</p>
+          </div>
+        </div>
+        <div class="checker-strip"></div>
+      </div>
+
+      <div class="newsletter-box">
+        <h4>únete al club creativo! 💌</h4>
+        <p>recibe recursos gratis &amp; <span style="color:#E60073;">+ tips de diseño</span></p>
+        <form class="nl-form" onsubmit="subscribeNewsletter(event)">
+          <input type="email" id="nlEmail" class="nl-input" placeholder="tu@marca.com" required>
+          <button type="submit" class="nl-submit">ir!</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: PAQUETES, PORTAFOLIO & PLAYLIST -->
+    <section class="mid-windows-grid" id="servicios">
+
+      <!-- PAQUETES -->
+      <div class="win-box">
+        <div class="win-titlebar tb-mag-ora">
+          <div class="win-title-left">
+            <span>♡</span>
+            <span>paquetes y servicios</span>
+          </div>
+          <div class="win-controls">
+            <div class="win-ctrl-btn">_</div>
+            <div class="win-ctrl-btn">□</div>
+            <div class="win-ctrl-btn">×</div>
+          </div>
+        </div>
+        <div class="arrivals-body">
+          <div class="products-grid" id="productsGrid">
+
+            <div class="product-card" data-category="branding" data-name="kit identidad pop logo branding">
+              <div class="product-img-box" style="background: linear-gradient(180deg, #FFE5F1 0%, #FFFDF9 100%);">
+                <svg viewBox="0 0 100 100" width="84" height="84">
+                  <rect x="18" y="20" width="64" height="44" rx="8" fill="#FF007F" stroke="#1E0512" stroke-width="2.5"/>
+                  <text x="50" y="47" font-family="Fredoka" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFDF9" stroke="#1E0512" stroke-width="0.8">LOGO</text>
+                  <circle cx="28" cy="78" r="9" fill="#FF007F" stroke="#1E0512" stroke-width="2"/>
+                  <circle cx="50" cy="78" r="9" fill="#FFB300" stroke="#1E0512" stroke-width="2"/>
+                  <circle cx="72" cy="78" r="9" fill="#B8004C" stroke="#1E0512" stroke-width="2"/>
+                  <path d="M76 14 L79 20 L85 23 L79 26 L76 32 L73 26 L67 23 L73 20 Z" fill="#FFE066" stroke="#1E0512" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <div class="product-title">kit identidad pop</div>
+              <div class="product-price">$450.00</div>
+              <button type="button" class="add-cart-btn" onclick="addToQuote('Kit Identidad Pop', 450)">cotizar pack</button>
+            </div>
+
+            <div class="product-card" data-category="web" data-name="web retro landing page ui ux">
+              <div class="product-img-box" style="background: linear-gradient(180deg, #FFF0CC 0%, #FFFDF9 100%);">
+                <svg viewBox="0 0 100 100" width="84" height="84">
+                  <rect x="14" y="18" width="72" height="58" rx="6" fill="#FFFDF9" stroke="#1E0512" stroke-width="2.5"/>
+                  <rect x="14" y="18" width="72" height="14" rx="4" fill="#B8004C" stroke="#1E0512" stroke-width="2"/>
+                  <circle cx="23" cy="25" r="2.5" fill="#FFE066"/>
+                  <circle cx="31" cy="25" r="2.5" fill="#FF007F"/>
+                  <rect x="22" y="38" width="34" height="28" rx="3" fill="#FFE5F1" stroke="#1E0512" stroke-width="1.5"/>
+                  <rect x="60" y="38" width="18" height="12" rx="2" fill="#FFB300" stroke="#1E0512" stroke-width="1.5"/>
+                  <rect x="60" y="54" width="18" height="12" rx="2" fill="#FF7B00" stroke="#1E0512" stroke-width="1.5"/>
+                  <polygon points="62,64 62,82 67,77 71,85 74,83 70,75 76,75" fill="#FFFDF9" stroke="#1E0512" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <div class="product-title">web retro / landing</div>
+              <div class="product-price">$680.00</div>
+              <button type="button" class="add-cart-btn" onclick="addToQuote('Web Retro / Landing', 680)">cotizar pack</button>
+            </div>
+
+            <div class="product-card" data-category="packaging" data-name="pack merch stickers empaque">
+              <div class="product-img-box" style="background: linear-gradient(180deg, #FFD6E8 0%, #FFFDF9 100%);">
+                <svg viewBox="0 0 100 100" width="84" height="84">
+                  <rect x="22" y="24" width="44" height="54" rx="6" fill="#FF66B2" stroke="#1E0512" stroke-width="2.5"/>
+                  <rect x="28" y="34" width="32" height="24" rx="4" fill="#FFFDF9" stroke="#1E0512" stroke-width="1.5"/>
+                  <text x="44" y="49" font-family="Silkscreen" font-size="8" text-anchor="middle" fill="#8E0038">PACK</text>
+                  <circle cx="68" cy="64" r="16" fill="#FFE066" stroke="#1E0512" stroke-width="2"/>
+                  <text x="68" y="67" font-family="Fredoka" font-size="9" font-weight="700" text-anchor="middle" fill="#1E0512">100%</text>
+                </svg>
+              </div>
+              <div class="product-title">pack merch y stickers</div>
+              <div class="product-price">$320.00</div>
+              <button type="button" class="add-cart-btn" onclick="addToQuote('Pack Merch & Stickers', 320)">cotizar pack</button>
+            </div>
+
+          </div>
+          <a href="#todos" class="view-all-link" onclick="filterServices('all'); return false;">» ver todos los paquetes y servicios</a>
+        </div>
+      </div>
+
+      <!-- PORTAFOLIO -->
+      <div class="win-box" id="portafolio">
+        <div class="win-titlebar tb-rv-mag">
+          <div class="win-title-left">
+            <span>♡</span>
+            <span>casos de estudio</span>
+          </div>
+          <div class="win-controls">
+            <div class="win-ctrl-btn">_</div>
+            <div class="win-ctrl-btn">□</div>
+            <div class="win-ctrl-btn">×</div>
+          </div>
+        </div>
+        <div class="community-body">
+          <div class="polaroid-collage">
+            <div class="polaroid-card p1" onclick="openCaseStudy('Kira Matcha Bar', 'Rebranding & Packaging Y2K', 'Diseñamos la identidad completa, vasos holográficos y stickers coleccionables para Kira Matcha, aumentando sus ventas en redes un 210%.')">
+              <div class="polaroid-img">
+                <svg viewBox="0 0 80 65" width="100%" height="100%">
+                  <rect width="80" height="65" fill="#FFF0CC"/>
+                  <rect x="26" y="18" width="28" height="36" rx="4" fill="#FFB300" stroke="#1E0512" stroke-width="2"/>
+                  <rect x="22" y="14" width="36" height="6" rx="2" fill="#FFFDF9" stroke="#1E0512" stroke-width="1.5"/>
+                  <line x1="44" y1="4" x2="40" y2="14" stroke="#FF007F" stroke-width="3"/>
+                  <circle cx="40" cy="36" r="6" fill="#FF007F" stroke="#1E0512" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <div style="font-size:11px; text-align:center; font-weight:700;">Kira Matcha</div>
+            </div>
+
+            <div class="polaroid-card p2" onclick="openCaseStudy('CyberPop Festival', 'Dirección de Arte & Web 3D', 'Creamos el cartel oficial, sistema de boletos digitales y sitio interactivo estilo Windows 98 para el festival indie CyberPop 2026.')">
+              <div class="polaroid-img">
+                <svg viewBox="0 0 80 65" width="100%" height="100%">
+                  <rect width="80" height="65" fill="#B8004C"/>
+                  <circle cx="40" cy="32" r="20" fill="#FF007F" stroke="#1E0512" stroke-width="2"/>
+                  <text x="40" y="36" font-family="Fredoka" font-size="11" font-weight="700" text-anchor="middle" fill="#FFE066">FEST '26</text>
+                </svg>
+              </div>
+              <div style="font-size:11px; text-align:center; font-weight:700;">CyberPop Fest</div>
+            </div>
+
+            <div class="polaroid-card p3" onclick="openCaseStudy('Mochi Skincare', 'Identidad & Cajas Holográficas', 'Sistema de empaques en tonos rosa magenta y amarillo solar con tipografía pixelada y personajes mascota para línea de skincare.')">
+              <div class="polaroid-img">
+                <svg viewBox="0 0 80 65" width="100%" height="100%">
+                  <rect width="80" height="65" fill="#FFE5F1"/>
+                  <rect x="24" y="20" width="32" height="30" rx="6" fill="#FF66B2" stroke="#1E0512" stroke-width="2"/>
+                  <circle cx="40" cy="35" r="7" fill="#FFE066" stroke="#1E0512" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <div style="font-size:11px; text-align:center; font-weight:700;">Mochi Skin</div>
+            </div>
+
+            <div class="speech-bubble-tag">haz clic!</div>
+          </div>
+
+          <p class="community-caption">
+            creamos marcas que destacan:<br>
+            <strong>@aurorastudio.design</strong>
+          </p>
+
+          <a href="portafolio.html" class="upload-pics-btn" style="text-decoration:none; display:inline-block; margin-bottom:6px;">ver portafolio completo ✨</a>
+          <div class="tiny-hearts">♥ ♥ ♥</div>
+
+          <svg class="purple-flip-mini" viewBox="0 0 60 100">
+            <rect x="14" y="8" width="32" height="40" rx="7" fill="#8E0038" stroke="#1E0512" stroke-width="2.5"/>
+            <rect x="19" y="14" width="22" height="24" rx="3" fill="#FF66B2"/>
+            <rect x="12" y="48" width="36" height="44" rx="8" fill="#B8004C" stroke="#1E0512" stroke-width="2.5"/>
+            <circle cx="30" cy="60" r="5" fill="#FFE066"/>
+            <rect x="18" y="70" width="24" height="14" rx="2" fill="#FFB300"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- PLAYLIST -->
+      <div class="win-box">
+        <div class="win-titlebar tb-ora-rv">
+          <div class="win-title-left">
+            <span>☆</span>
+            <span>playlist diseño</span>
+          </div>
+          <div class="win-controls">
+            <div class="win-ctrl-btn">_</div>
+            <div class="win-ctrl-btn">□</div>
+            <div class="win-ctrl-btn">×</div>
+          </div>
+        </div>
+        <div class="playlist-body">
+          <ul class="track-list" id="playlistTracks">
+            <li class="track-item active" onclick="selectTrack(0)">
+              <span class="track-num">01</span>
+              <span class="track-name">render_final.mp3</span>
+              <span class="track-dur">2:31</span>
+            </li>
+            <li class="track-item" onclick="selectTrack(1)">
+              <span class="track-num">02</span>
+              <span class="track-name">vectores &amp; café</span>
+              <span class="track-dur">🔊 3:12</span>
+            </li>
+            <li class="track-item" onclick="selectTrack(2)">
+              <span class="track-num">03</span>
+              <span class="track-name">pixel sunset</span>
+              <span class="track-dur">2:45</span>
+            </li>
+            <li class="track-item" onclick="selectTrack(3)">
+              <span class="track-num">04</span>
+              <span class="track-name">pantone 2002</span>
+              <span class="track-dur">3:07</span>
+            </li>
+            <li class="track-item" onclick="selectTrack(4)">
+              <span class="track-num">05</span>
+              <span class="track-name">bezier dreams</span>
+              <span class="track-dur">4:09</span>
+            </li>
+            <li class="track-item" onclick="selectTrack(5)">
+              <span class="track-num">06</span>
+              <span class="track-name">ctrl+z (remix)</span>
+              <span class="track-dur">2:56</span>
+            </li>
+            <li class="track-item" onclick="selectTrack(6)">
+              <span class="track-num">07</span>
+              <span class="track-name">cmyk crush</span>
+              <span class="track-dur">3:33</span>
+            </li>
+            <li class="track-item" onclick="selectTrack(7)">
+              <span class="track-num">08</span>
+              <span class="track-name">entrega_v9_ok</span>
+              <span class="track-dur">2:22</span>
+            </li>
+          </ul>
+          <div class="playlist-footer-ctrl">
+            <button type="button" onclick="prevTrack()" style="background:none;border:none;cursor:pointer;font-size:14px;">◀◀</button>
+            <button type="button" onclick="togglePlay()" style="background:none;border:none;cursor:pointer;font-size:15px;">▷</button>
+            <button type="button" onclick="nextTrack()" style="background:none;border:none;cursor:pointer;font-size:14px;">▶▶</button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- SECCIÓN 4: BLOG, BANNER ESTUDIO & PROCESO -->
+    <section class="bottom-windows-grid" id="estudio">
+
+      <!-- BLOG -->
+      <div class="win-box">
+        <div class="win-titlebar tb-mag-rv">
+          <div class="win-title-left">
+            <span>✿</span>
+            <span>recursos &amp; blog</span>
+          </div>
+          <div class="win-controls">
+            <div class="win-ctrl-btn">_</div>
+            <div class="win-ctrl-btn">□</div>
+            <div class="win-ctrl-btn">×</div>
+          </div>
+        </div>
+        <div class="blog-body">
+          <ul class="blog-links">
+            <li onclick="openBlogModal('10 tendencias Y2K que dominan el branding en 2026', 'El regreso de las tipografías cromadas, los degradados neón, las interfaces inspiradas en sistemas operativos de los 2000 y los stickers vectoriales están haciendo que las marcas conecten con la Gen Z y millennials nostálgicos.')">
+              &gt; 10 tendencias y2k que dominan el branding
+            </li>
+            <li onclick="openBlogModal('Cómo preparar el brief perfecto para tu marca', 'Antes de abrir Illustrator o Figma, define tu público objetivo, tus 3 valores clave, referencias visuales y los puntos de contacto donde vivirá tu identidad (web, empaque, redes).')">
+              &gt; cómo armar el brief perfecto para tu marca
+            </li>
+            <li onclick="openBlogModal('Guía rápida: RGB vs CMYK sin morir en el intento', 'Usa RGB para pantallas, redes sociales y sitios web vibrantes. Cambia a CMYK con perfiles calibrados antes de mandar stickers, cajas o tarjetas a imprenta.')">
+              &gt; guía rgb vs cmyk para imprenta y web
+            </li>
+          </ul>
+
+          <div class="retro-pc-widget">
+            <svg viewBox="0 0 110 85" width="96" height="74">
+              <rect x="22" y="6" width="66" height="48" rx="6" fill="#FFF3D6" stroke="#1E0512" stroke-width="2.5"/>
+              <rect x="28" y="12" width="54" height="34" rx="4" fill="#FF007F" stroke="#1E0512" stroke-width="2"/>
+              <path d="M35 38 Q48 16 60 32 T76 20" stroke="#FFE066" stroke-width="2.5" fill="none"/>
+              <circle cx="35" cy="38" r="2.5" fill="#FFFDF9"/>
+              <circle cx="76" cy="20" r="2.5" fill="#FFFDF9"/>
+              <rect x="14" y="56" width="82" height="14" rx="3" fill="#FFB300" stroke="#1E0512" stroke-width="2.5"/>
+              <rect x="58" y="61" width="26" height="4" fill="#1E0512"/>
+              <polygon points="10,74 100,74 106,82 4,82" fill="#FF66B2" stroke="#1E0512" stroke-width="2"/>
+            </svg>
+            <div class="smiley-sticker-circle">☺</div>
+          </div>
+
+          <a href="blog.html" class="read-more-blog">
+            leer más en el blog →
+          </a>
+        </div>
+      </div>
+
+      <!-- BANNER CENTRAL -->
+      <div class="welcome-banner-card">
+        <div class="banner-inner-art">
+          <span class="sparkle-star" style="top:14px; left:18px; color:#FFFDF9; font-size:20px;">✦</span>
+          <span class="sparkle-star" style="top:22px; right:26px; color:#FFE066; font-size:18px;">✧</span>
+          <span class="sparkle-star" style="bottom:48px; left:30px; color:#FFE066; font-size:16px;">✦</span>
+          <span class="sparkle-star" style="bottom:65px; right:80px; color:#FFFDF9; font-size:15px;">✦</span>
+
+          <h2 class="banner-3d-heading">
+            BIENVENIDO A<br>AURORA STUDIO
+          </h2>
+          <p class="banner-tagline">no seguimos tendencias, diseñamos el futuro retro.</p>
+          <button type="button" class="banner-shop-btn" onclick="openBriefModal()">iniciar proyecto →</button>
+
+          <svg class="kawaii-kitty" viewBox="0 0 110 120">
+            <path d="M24 38 L18 12 L42 26 Z" fill="#FFFDF9" stroke="#1E0512" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M86 38 L92 12 L68 26 Z" fill="#FFFDF9" stroke="#1E0512" stroke-width="3" stroke-linejoin="round"/>
+            <ellipse cx="55" cy="48" rx="36" ry="28" fill="#FFFDF9" stroke="#1E0512" stroke-width="3"/>
+            <g transform="rotate(18 76 24)">
+              <ellipse cx="66" cy="24" rx="10" ry="8" fill="#FF007F" stroke="#1E0512" stroke-width="2.5"/>
+              <ellipse cx="86" cy="24" rx="10" ry="8" fill="#FF007F" stroke="#1E0512" stroke-width="2.5"/>
+              <circle cx="76" cy="24" r="5" fill="#FFE066" stroke="#1E0512" stroke-width="2.5"/>
+            </g>
+            <ellipse cx="41" cy="50" rx="3" ry="4.5" fill="#1E0512"/>
+            <ellipse cx="69" cy="50" rx="3" ry="4.5" fill="#1E0512"/>
+            <rect x="33" y="44" width="16" height="12" rx="3" fill="rgba(255, 179, 0, 0.35)" stroke="#B8004C" stroke-width="2"/>
+            <rect x="61" y="44" width="16" height="12" rx="3" fill="rgba(255, 179, 0, 0.35)" stroke="#B8004C" stroke-width="2"/>
+            <line x1="49" y1="49" x2="61" y2="49" stroke="#B8004C" stroke-width="2"/>
+            <ellipse cx="55" cy="56" rx="4" ry="2.8" fill="#FFB300" stroke="#1E0512" stroke-width="2"/>
+            <line x1="14" y1="46" x2="26" y2="48" stroke="#1E0512" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="12" y1="54" x2="25" y2="54" stroke="#1E0512" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="84" y1="48" x2="96" y2="46" stroke="#1E0512" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="85" y1="54" x2="98" y2="54" stroke="#1E0512" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M34 74 L76 74 L82 104 L28 104 Z" fill="#B8004C" stroke="#1E0512" stroke-width="3"/>
+            <rect x="42" y="74" width="26" height="14" fill="#FFE066" stroke="#1E0512" stroke-width="2"/>
+            <ellipse cx="24" cy="84" rx="8" ry="7" fill="#FFFDF9" stroke="#1E0512" stroke-width="2.5"/>
+            <ellipse cx="86" cy="84" rx="8" ry="7" fill="#FFFDF9" stroke="#1E0512" stroke-width="2.5"/>
+            <ellipse cx="42" cy="108" rx="10" ry="7" fill="#FFFDF9" stroke="#1E0512" stroke-width="2.5"/>
+            <ellipse cx="68" cy="108" rx="10" ry="7" fill="#FFFDF9" stroke="#1E0512" stroke-width="2.5"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- PROCESO -->
+      <div class="win-box" id="proceso">
+        <div class="win-titlebar tb-ora-mag">
+          <div class="win-title-left">
+            <span>☆</span>
+            <span>nuestro proceso</span>
+          </div>
+          <div class="win-controls">
+            <div class="win-ctrl-btn">_</div>
+            <div class="win-ctrl-btn">□</div>
+            <div class="win-ctrl-btn">×</div>
+          </div>
+        </div>
+        <div class="faves-body">
+          <ul class="faves-list">
+            <li onclick="openBlogModal('Paso 01: Discovery & Brief', 'Analizamos tu marca, competencia y objetivos en una sesión creativa para definir el rumbo visual.')">
+              <span class="fave-left"><span style="color:#FF007F;">🔍</span> 01. discovery</span>
+              <span class="fave-count">(Día 1)</span>
+            </li>
+            <li onclick="openBlogModal('Paso 02: Moodboard & Concepto', 'Creamos tableros de inspiración Y2K, paletas de color y propuestas tipográficas únicas.')">
+              <span class="fave-left"><span style="color:#FFB300;">🎨</span> 02. moodboard</span>
+              <span class="fave-count">(Día 3)</span>
+            </li>
+            <li onclick="openBlogModal('Paso 03: Diseño & Iteración', 'Desarrollamos tu logotipo, sistema gráfico o interfaz web con rondas de feedback colaborativo.')">
+              <span class="fave-left"><span style="color:#B8004C;">✨</span> 03. diseño</span>
+              <span class="fave-count">(Día 7)</span>
+            </li>
+            <li onclick="openBlogModal('Paso 04: Entrega Final & Brandbook', 'Recibes todos los archivos editables, manual de identidad y recursos listos para lanzar.')">
+              <span class="fave-left"><span style="color:#FF7B00;">🚀</span> 04. entrega</span>
+              <span class="fave-count">&gt;&gt;</span>
+            </li>
+          </ul>
+
+          <svg class="heart-locket" viewBox="0 0 70 70">
+            <path d="M35 58 C35 58, 10 42, 10 24 C10 14, 18 8, 26 8 C31 8, 35 12, 35 16 C35 12, 39 8, 44 8 C52 8, 60 14, 60 24 C60 42, 35 58, 35 58 Z" fill="#FFB300" stroke="#1E0512" stroke-width="2.5"/>
+            <path d="M22 16 C17 18, 16 24, 18 29" stroke="#FFFDF9" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <circle cx="35" cy="6" r="4" fill="none" stroke="#1E0512" stroke-width="2"/>
+          </svg>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- BARRA INFERIOR MARQUEE -->
+    <div class="bottom-marquee-strip">
+      <div class="marquee-content" style="animation-duration: 24s;">
+        <span>✦ REVISIONES ILIMITADAS EN BRANDING ✦</span>
+        <span>♥ ♥</span>
+        <span>✦ NUEVOS CUPOS DISPONIBLES ESTE MES ✦</span>
+        <span>🦋 ✦ ✦</span>
+        <span>✦ DISEÑO QUE SE QUEDA EN LA MEMORIA ✦</span>
+        <span>♥ ♥</span>
+        <span>✦ STAY RETRO &amp; CREATIVE ✦</span>
+        <span>✦ REVISIONES ILIMITADAS EN BRANDING ✦</span>
+        <span>♥ ♥</span>
+        <span>✦ NUEVOS CUPOS DISPONIBLES ESTE MES ✦</span>
+      </div>
+    </div>
+
+    <div class="checker-divider"></div>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+      <div class="footer-brand">
+        <h3>aurora studio™</h3>
+        <p>© 2020-2026 Aurora Graphic Studio<br>Todos los derechos reservados.</p>
+      </div>
+
+      <div class="footer-col">
+        <h5>servicios</h5>
+        <ul>
+          <li><a href="#servicios" onclick="filterServices('branding')">branding &amp; logos</a></li>
+          <li><a href="#servicios" onclick="filterServices('web')">diseño web y2k</a></li>
+          <li><a href="#servicios" onclick="filterServices('packaging')">packaging &amp; merch</a></li>
+          <li><a href="#servicios" onclick="filterServices('all')">ver todos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>clientes</h5>
+        <ul>
+          <li><a href="#brief" onclick="openBriefModal(); return false;">enviar briefing</a></li>
+          <li><a href="#cotizar" onclick="toggleQuoteDrawer(); return false;">mi cotización</a></li>
+          <li><a href="#faq" onclick="openBlogModal('Preguntas Frecuentes', '• ¿Cuánto tarda un proyecto de branding? Entre 10 y 15 días hábiles.\n• ¿Entregan archivos editables? Sí, entregamos vectores AI, EPS, SVG, Figma y manual en PDF.\n• ¿Cómo se realiza el pago? 50% de anticipo al iniciar y 50% contra entrega final.'); return false;">preguntas frecuentes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>estudio</h5>
+        <ul>
+          <li><a href="portafolio.html">casos de éxito</a></li>
+          <li><a href="#vacantes" onclick="openBlogModal('Únete al Equipo Aurora', '¿Eres ilustrador 3D, diseñador motion o frontend creativo? Envía tu portafolio a hola@aurorastudio.design'); return false;">vacantes</a></li>
+          <li><a href="#collab" onclick="openBriefModal(); return false;">colaboraciones</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>legal</h5>
+        <ul>
+          <li><a href="#terminos" onclick="openBlogModal('Términos de Servicio', 'Todos los proyectos incluyen cesión de derechos comerciales una vez liquidado el 100% del presupuesto acordado.'); return false;">términos y condiciones</a></li>
+          <li><a href="#privacidad" onclick="openBlogModal('Privacidad & NDA', 'Tu idea está segura con nosotros. Firmamos acuerdos de confidencialidad (NDA) antes de iniciar cualquier proyecto.'); return false;">política de privacidad</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h5>síguenos en redes!</h5>
+        <div class="social-circles">
+          <a href="https://www.instagram.com/aurora_casa_creativa/?hl=es" target="_blank" rel="noopener noreferrer" class="social-circle" style="background:#FF007F;" onclick="showToast('Abriendo @aurora_casa_creativa en Instagram ✨');">📷</a>
+          <a href="https://www.tiktok.com/search?q=animacion%20de%20marca&t=1788042994884" target="_blank" rel="noopener noreferrer" class="social-circle" style="background:#B8004C;" onclick="showToast('Abriendo animación de marca en TikTok 🎵');">♪</a>
+          <a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer" class="social-circle" style="background:#FFB300; color:#1E0512;" onclick="showToast('Abriendo portafolio en Behance 🎨');">Bē</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="social-circle" style="background:#FF7B00;" onclick="showToast('Abriendo tutoriales en YouTube ▶');">▶</a>
+          <a href="https://es.pinterest.com/" target="_blank" rel="noopener noreferrer" class="social-circle" style="background:#E60073;" onclick="showToast('Abriendo moodboards en Pinterest 📌');">P</a>
+        </div>
+      </div>
+
+      <div class="win98-badge">
+        <div class="win98-flag">
+          <span style="background:#FF007F;"></span>
+          <span style="background:#FFB300;"></span>
+          <span style="background:#B8004C;"></span>
+          <span style="background:#FF7B00;"></span>
+        </div>
+        <div>
+          Designed for<br>
+          <strong>Creative Web</strong><br>
+          Aurora OS
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- BARRA DE TAREAS WINDOWS 98 -->
+  <div class="win98-taskbar">
+    <button type="button" class="start-btn" onclick="toggleStartMenu()">
+      <span class="start-logo">
+        <i style="background:#FF007F;"></i>
+        <i style="background:#FFB300;"></i>
+        <i style="background:#B8004C;"></i>
+        <i style="background:#FF7B00;"></i>
+      </span>
+      <span>inicio</span>
+    </button>
+
+    <div class="taskbar-tabs">
+      <div class="task-tab active" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+        <span>🎨</span>
+        <span>aurora_studio.html</span>
+      </div>
+      <div class="task-tab" onclick="openBriefModal()">
+        <span>✉️</span>
+        <span>nuevo_briefing (1)</span>
+      </div>
+      <div class="task-tab" onclick="toggleQuoteDrawer()">
+        <span>📋</span>
+        <span>cotizador (<span id="taskQuoteCount">0</span>)</span>
+      </div>
+    </div>
+
+    <div class="system-tray">
+      <span title="Audio Studio FM" onclick="togglePlay()" style="cursor:pointer;">🔊</span>
+      <span title="Briefing" onclick="openBriefModal()" style="cursor:pointer;">✉️</span>
+      <span id="liveClock">10:30 PM</span>
+    </div>
+  </div>
+
+  <!-- MENÚ INICIO -->
+  <div class="start-menu-popup" id="startMenu">
+    <div class="start-sidebar-banner">AURORA STUDIO </div>
+    <div class="start-menu-items">
+      <div class="start-menu-item" onclick="filterServices('all'); toggleStartMenu();"><span>⭐</span> Todos los Paquetes</div>
+      <div class="start-menu-item" onclick="filterServices('branding'); toggleStartMenu();"><span>✨</span> Branding Y2K</div>
+      <div class="start-menu-item" onclick="filterServices('web'); toggleStartMenu();"><span>💻</span> Diseño Web Retro</div>
+      <div class="start-menu-item" onclick="filterServices('packaging'); toggleStartMenu();"><span>📦</span> Packaging &amp; Merch</div>
+      <hr style="border:none; border-top:1px solid #C896AD; margin:4px 0;">
+      <div class="start-menu-item" onclick="openBriefModal(); toggleStartMenu();"><span>💌</span> Enviar Briefing</div>
+      <div class="start-menu-item" onclick="toggleQuoteDrawer(); toggleStartMenu();"><span>📋</span> Ver Cotización (<span id="menuQuoteCount">0</span>)</div>
+    </div>
+  </div>
+
+  <!-- MODAL COTIZADOR -->
+  <div class="retro-modal-overlay" id="quoteModal">
+    <div class="retro-modal-win">
+      <div class="win-titlebar tb-mag-ora">
+        <div class="win-title-left"><span>📋 tu_cotizacion.exe</span></div>
+        <div class="win-controls">
+          <div class="win-ctrl-btn" onclick="toggleQuoteDrawer()">×</div>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div id="quoteItemsList">
+          <p>Tu cotizador está vacío. ¡Selecciona algún paquete de diseño!</p>
+        </div>
+        <div style="margin-top:12px; border-top:2px dashed #FF66B2; padding-top:10px; display:flex; justify-content:space-between; align-items:center;">
+          <strong>Inversión Estimada: <span id="quoteTotal">$0.00</span> USD</strong>
+          <button type="button" class="btn-y2k-pink" onclick="proceedToBriefFromQuote()">solicitar propuesta →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL BRIEFING -->
+  <div class="retro-modal-overlay" id="briefModal">
+    <div class="retro-modal-win" style="max-width:480px;">
+      <div class="win-titlebar tb-rv-mag">
+        <div class="win-title-left"><span>💌 briefing_creativo.exe</span></div>
+        <div class="win-controls">
+          <div class="win-ctrl-btn" onclick="closeBriefModal()">×</div>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <h3 id="briefModalTitle" style="font-family:'Fredoka',sans-serif; color:#8E0038; margin-bottom:6px;">Cuéntanos sobre tu proyecto ✨</h3>
+        <p id="briefModalDesc" style="margin-bottom:12px;">Completa este mini-brief y te enviaremos una propuesta visual y presupuesto en menos de 24 horas.</p>
+        <form onsubmit="submitBriefForm(event)" style="display:flex; flex-direction:column; gap:10px;">
+          <input type="text" id="briefBrand" placeholder="Nombre de tu marca o proyecto" required style="padding:8px; border:2px solid #1E0512; font-family:inherit; background:#FFFDF9;">
+          <input type="email" id="briefEmail" placeholder="Tu correo electrónico" required style="padding:8px; border:2px solid #1E0512; font-family:inherit; background:#FFFDF9;">
+          <select id="briefService" style="padding:8px; border:2px solid #1E0512; font-family:inherit; background:#FFFDF9;">
+            <option value="Kit Identidad Pop ($450)">Kit Identidad Pop ($450)</option>
+            <option value="Web Retro / Landing ($680)">Web Retro / Landing ($680)</option>
+            <option value="Pack Merch & Stickers ($320)">Pack Merch y Stickers ($320)</option>
+            <option value="Proyecto Completo a Medida">Proyecto Completo a Medida</option>
+          </select>
+          <textarea id="briefNotes" rows="3" placeholder="Describe tu vibra, colores favoritos o idea..." style="padding:8px; border:2px solid #1E0512; font-family:inherit; background:#FFFDF9;"></textarea>
+          <div style="display:flex; justify-content:flex-end; gap:8px;">
+            <button type="button" class="win-ok-btn" onclick="closeBriefModal()">cancelar</button>
+            <button type="submit" class="btn-y2k-pink">enviar briefing ✨</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL GENÉRICO -->
+  <div class="retro-modal-overlay" id="infoModal">
+    <div class="retro-modal-win">
+      <div class="win-titlebar tb-ora-rv">
+        <div class="win-title-left"><span id="infoModalTitle">info.txt</span></div>
+        <div class="win-controls">
+          <div class="win-ctrl-btn" onclick="closeInfoModal()">×</div>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <h3 id="infoModalHeading" style="font-family:'Fredoka',sans-serif; color:#8E0038; margin-bottom:8px;"></h3>
+        <p id="infoModalText" style="white-space:pre-line; margin-bottom:14px;"></p>
+        <div style="display:flex; justify-content:flex-end; gap:8px;">
+          <button type="button" class="win-ok-btn" onclick="closeInfoModal()">cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="y2k-toast" id="y2kToast">✨ agregado a tu cotización!</div>
+
+  <script>
+    const tracks = [
+      { title: "render_final.mp3", artist: "por aurora beats", dur: "2:31", freq: [261.63, 329.63, 392.00, 493.88] },
+      { title: "vectores & café", artist: "por pixel lab", dur: "3:12", freq: [293.66, 349.23, 440.00, 523.25] },
+      { title: "pixel sunset", artist: "por cyber muse", dur: "2:45", freq: [220.00, 261.63, 329.63, 392.00] },
+      { title: "pantone 2002", artist: "por cmyk girl", dur: "3:07", freq: [246.94, 293.66, 369.99, 440.00] },
+      { title: "bezier dreams", artist: "por vector club", dur: "4:09", freq: [196.00, 246.94, 293.66, 369.99] },
+      { title: "ctrl+z (remix)", artist: "por undo crew", dur: "2:56", freq: [329.63, 392.00, 493.88, 587.33] },
+      { title: "cmyk crush", artist: "por aurora beats", dur: "3:33", freq: [277.18, 329.63, 415.30, 493.88] },
+      { title: "entrega_v9_ok", artist: "por final_final", dur: "2:22", freq: [261.63, 311.13, 392.00, 466.16] }
+    ];
+
+    let currentTrackIdx = 0;
+    let isPlaying = false;
+    let progressVal = 35;
+    let progressTimer = null;
+    let audioCtx = null;
+    let synthInterval = null;
+
+    function initAudio() {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    }
+
+    function playRetroNote(freq) {
+      if (!audioCtx) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      gain.gain.setValueAtTime(0.035, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.45);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + 0.45);
+    }
+
+    function startSynthLoop() {
+      stopSynthLoop();
+      initAudio();
+      let step = 0;
+      const notes = tracks[currentTrackIdx].freq;
+      synthInterval = setInterval(() => {
+        if (!isPlaying) return;
+        playRetroNote(notes[step % notes.length]);
+        step++;
+      }, 450);
+    }
+
+    function stopSynthLoop() {
+      if (synthInterval) clearInterval(synthInterval);
+    }
+
+    function togglePlay() {
+      isPlaying = !isPlaying;
+      const btn = document.getElementById('playPauseBtn');
+      const eq = document.getElementById('eqVisualizer');
+      if (isPlaying) {
+        btn.textContent = '❚❚';
+        eq.classList.remove('paused');
+        startSynthLoop();
+        progressTimer = setInterval(() => {
+          progressVal = (progressVal + 1) % 101;
+          document.getElementById('npProgressFill').style.width = progressVal + '%';
+        }, 600);
+        showToast('🎵 Reproduciendo: ' + tracks[currentTrackIdx].title);
+      } else {
+        btn.textContent = '▶';
+        eq.classList.add('paused');
+        stopSynthLoop();
+        clearInterval(progressTimer);
+      }
+    }
+
+    function selectTrack(idx) {
+      currentTrackIdx = idx;
+      progressVal = 10;
+      document.getElementById('npProgressFill').style.width = '10%';
+      document.getElementById('npTitle').textContent = tracks[idx].title;
+      document.getElementById('npArtist').textContent = tracks[idx].artist;
+      document.querySelectorAll('.track-item').forEach((el, i) => {
+        el.classList.toggle('active', i === idx);
+      });
+      if (!isPlaying) togglePlay();
+      else {
+        startSynthLoop();
+        showToast('🎵 Pista: ' + tracks[idx].title);
+      }
+    }
+
+    function nextTrack() { selectTrack((currentTrackIdx + 1) % tracks.length); }
+    function prevTrack() { selectTrack((currentTrackIdx - 1 + tracks.length) % tracks.length); }
+    function seekAudio(e) {
+      const rect = e.currentTarget.getBoundingClientRect();
+      progressVal = Math.max(0, Math.min(100, Math.round(((e.clientX - rect.left) / rect.width) * 100)));
+      document.getElementById('npProgressFill').style.width = progressVal + '%';
+    }
+
+    let quoteItems = [];
+    let discountApplied = false;
+
+    function addToQuote(name, price) {
+      quoteItems.push({ name, price });
+      updateQuoteUI();
+      showToast(`✨ "${name}" añadido a tu cotización!`);
+    }
+
+    function removeFromQuote(idx) {
+      quoteItems.splice(idx, 1);
+      updateQuoteUI();
+    }
+
+    function updateQuoteUI() {
+      document.getElementById('taskQuoteCount').textContent = quoteItems.length;
+      document.getElementById('menuQuoteCount').textContent = quoteItems.length;
+      const list = document.getElementById('quoteItemsList');
+      if (quoteItems.length === 0) {
+        list.innerHTML = '<p>Tu cotizador está vacío. ¡Selecciona algún paquete de diseño!</p>';
+        document.getElementById('quoteTotal').textContent = '$0.00';
+        return;
+      }
+      let total = 0;
+      list.innerHTML = quoteItems.map((item, idx) => {
+        total += item.price;
+        return `<div style="display:flex; justify-content:space-between; align-items:center; padding:6px 0; border-bottom:1px solid #FFD6E8;">
+          <span>✨ ${item.name}</span>
+          <span><strong>$${item.price.toFixed(2)}</strong> <button type="button" onclick="removeFromQuote(${idx})" style="margin-left:6px; border:1px solid #1E0512; background:#FFE5F1; cursor:pointer;">×</button></span>
+        </div>`;
+      }).join('');
+      if (discountApplied) {
+        total *= 0.85;
+        list.innerHTML += `<div style="color:#E60073; font-weight:700; margin-top:6px;">🎟️ Cupón AURORA15 aplicado (-15% en tu primer proyecto)</div>`;
+      }
+      document.getElementById('quoteTotal').textContent = '$' + total.toFixed(2);
+    }
+
+    function toggleQuoteDrawer() {
+      document.getElementById('quoteModal').classList.toggle('open');
+    }
+
+    function proceedToBriefFromQuote() {
+      toggleQuoteDrawer();
+      const summary = quoteItems.map(i => i.name).join(', ');
+      openBriefModal(summary ? `Interés en: ${summary}` : '');
+    }
+
+    function openBriefModal(prefillNote = '') {
+      if (prefillNote) document.getElementById('briefNotes').value = prefillNote;
+      document.getElementById('briefModal').classList.add('open');
+    }
+
+    function closeBriefModal() {
+      document.getElementById('briefModal').classList.remove('open');
+    }
+
+    function submitBriefForm(e) {
+      e.preventDefault();
+      const brand = document.getElementById('briefBrand').value;
+      closeBriefModal();
+      showToast(`💌 ¡Brief de "${brand}" enviado a Aurora Studio!`);
+      e.target.reset();
+    }
+
+    function openCaseStudy(title, subtitle, desc) {
+      document.getElementById('infoModalTitle').textContent = 'caso_estudio.pdf';
+      document.getElementById('infoModalHeading').textContent = `${title} — ${subtitle}`;
+      document.getElementById('infoModalText').textContent = desc;
+      document.getElementById('infoModal').classList.add('open');
+    }
+
+    function openBlogModal(heading, text) {
+      document.getElementById('infoModalTitle').textContent = 'articulo_blog.txt';
+      document.getElementById('infoModalHeading').textContent = heading;
+      document.getElementById('infoModalText').textContent = text;
+      document.getElementById('infoModal').classList.add('open');
+    }
+
+    function closeInfoModal() {
+      document.getElementById('infoModal').classList.remove('open');
+    }
+
+    let msgRevealed = false;
+    function revealSecretOffer() {
+      const box = document.getElementById('newMsgContent');
+      if (!msgRevealed) {
+        box.innerHTML = 'código: <strong style="color:#E60073;">AURORA15</strong><br>15% off en branding!';
+        discountApplied = true;
+        updateQuoteUI();
+        msgRevealed = true;
+        showToast('🎟️ Cupón AURORA15 activado en tu cotizador!');
+      } else {
+        showToast('♥ Cupón AURORA15 listo para tu proyecto!');
+      }
+    }
+
+    function dismissMsg() {
+      document.getElementById('newMessageWin').style.opacity = '0.45';
+      showToast('Mensaje minimizado');
+    }
+
+    const phoneMsgs = ["ur brand", "let's rebrand!", "no boring logos", "pixel perfect", "hola aurora!"];
+    let phoneIdx = 0;
+    function cyclePhoneMsg() {
+      phoneIdx = (phoneIdx + 1) % phoneMsgs.length;
+      document.getElementById('phoneScreenText').textContent = phoneMsgs[phoneIdx];
+      showToast('📱 ' + phoneMsgs[phoneIdx]);
+    }
+
+    function interactTama(action) {
+      const status = document.getElementById('tamaStatus');
+      if (action === 'coffee') status.textContent = '¡doble espresso! ☕✨';
+      else if (action === 'inspo') status.textContent = '¡modo creativo! 🎨💖';
+      else status.textContent = '¡power nap! 💤🌙';
+    }
+
+    function filterServices(cat) {
+      const cards = document.querySelectorAll('.product-card');
+      cards.forEach(c => {
+        c.style.display = (cat === 'all' || c.dataset.category === cat) ? 'flex' : 'none';
+      });
+      document.getElementById('servicios').scrollIntoView({ behavior: 'smooth' });
+      showToast('✨ Mostrando: ' + cat.toUpperCase());
+    }
+
+    function handleSearch(e) { if (e.key === 'Enter') executeSearch(); }
+    function executeSearch() {
+      const q = document.getElementById('siteSearchInput').value.trim().toLowerCase();
+      const cards = document.querySelectorAll('.product-card');
+      let found = 0;
+      cards.forEach(c => {
+        const match = !q || c.dataset.name.includes(q);
+        c.style.display = match ? 'flex' : 'none';
+        if (match) found++;
+      });
+      document.getElementById('servicios').scrollIntoView({ behavior: 'smooth' });
+      showToast(q ? `🔍 ${found} servicio(s) para "${q}"` : 'Mostrando todos los servicios');
+    }
+
+    function subscribeNewsletter(e) {
+      e.preventDefault();
+      const email = document.getElementById('nlEmail').value;
+      if (email) {
+        showToast('💌 ¡Suscrito al Club Creativo Aurora!');
+        document.getElementById('nlEmail').value = '';
+      }
+    }
+
+    function toggleStartMenu() {
+      document.getElementById('startMenu').classList.toggle('open');
+    }
+
+    let toastTimeout;
+    function showToast(msg) {
+      const t = document.getElementById('y2kToast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => t.classList.remove('show'), 2600);
+    }
+
+    function updateClock() {
+      const now = new Date();
+      let h = now.getHours();
+      const m = String(now.getMinutes()).padStart(2, '0');
+      const ampm = h >= 12 ? 'PM' : 'AM';
+      h = h % 12 || 12;
+      document.getElementById('liveClock').textContent = `${h}:${m} ${ampm}`;
+    }
+    updateClock();
+    setInterval(updateClock, 15000);
+  </script>
+</body>
+</html>
